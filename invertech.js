@@ -437,7 +437,7 @@ const productos = [
     },
     {
         id: 108, nombre: "Samsung Galaxy Buds FE", categoria: "auriculares", precio: 4900,
-        imagen: "https://casacuesta.com/media/catalog/product/cache/fde49a4ea9a339628caa0bc56aea00ff/3/3/3342682-1__1706273738.jpg",
+        imagen: "https://shop.samsung.com/latin/cac/pub/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/s/m/sm-r420_galaxybuds3fe_000_setcutall.png?___store=sv",
         descripcion: "Audífonos ergonómicos inalámbricos con graves profundos e integración Galaxy.",
         caracteristicas: ["Cancelación activa de ruido", "Ajuste cómodo Wingtip", "Batería de hasta 30 horas"]
     },
