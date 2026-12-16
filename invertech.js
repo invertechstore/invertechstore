@@ -309,6 +309,13 @@ const productos = [
         caracteristicas: ["Telefono pensado para ser eficiente en actividades cotidianas como el estudio o navegacion rapida"],
         ram: "12 GB", almacenamiento: "256 GB", pantalla: "Principal AMOLED de 6,7", bateria: "5.000 mAh con carga rapida"
     },
+    {
+        id: 166, nombre: "Oukitel C18 Pro Max", categoria: "celulares", precio: 0, // Coloca aquí el precio en RD$
+        imagen: "https://cdn.shopify.com/s/files/1/0392/7428/3139/files/oukitel-c18-pro-max-product-color.jpg?v=1792747594",
+        descripcion: "Smartphone con pantalla de 6.9 pulgadas y tasa de refresco de 120 Hz, procesador Unisoc T615 y Android 16.",
+        caracteristicas: ["Cámara principal de hasta 64 MP según versión", "Conectividad 4G y NFC según versión", "Resistencia IP68, IP69K y MIL-STD-810H"],
+        ram: "4 GB o 6 GB", almacenamiento: "128 GB o 256 GB", pantalla: "TFT de 6.9 pulgadas HD+ 120Hz", bateria: "5000 mAh"
+    },
     // --- LAPTOPS ---
     {
         id: 4, nombre: "Laptop DELL i7", categoria: "laptops", precio: 12000,
@@ -692,6 +699,12 @@ const productos = [
         caracteristicas: ["Organiza y carga tres dispositivos a la vez.", "Almohadilla de carga inalámbrica de carga rápida.", "Alimentado por cable tipo C, incluido.","Cargos tanto en posición vertical como horizontal."]
     },
 
+    {
+        id: 167, nombre: "Cargador Efoxx Fast 20W", categoria: "cargadores", precio: 0, // Coloca aquí el precio en RD$
+        imagen: "images/efoxx-fast-20w.webp",
+        descripcion: "Cargador de pared Efoxx Fast 20W con compatibilidad QC 3.0 y Power Delivery de 20W.",
+        caracteristicas: ["Puerto USB-A con Quick Charge 3.0", "Puerto USB-C con Power Delivery 20W", "Carga de hasta 20W", "Garantía indicada en la caja: 2 años"]
+    },
     // --- CABLES ---
     {
         id: 20, nombre: "Cable USB-C a Tipo-C Mallado", categoria: "cables", precio: 200,
