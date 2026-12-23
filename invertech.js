@@ -908,7 +908,7 @@ const productos = [
         caracteristicas: ["Tecnología QLED", "Modo juego de baja latencia", "Sonido envolvente virtual"]
     },
     {
-        id: 86, nombre: "Smart TV 24\" HD para Cocina", categoria: "tv", precio: 8500,
+        id: 86, nombre: "Smart TV 32\" HD para Cocina", categoria: "tv", precio: 8500,
         imagen: "https://www.cdiscount.com/pdt2/1/1/6/1/700x700/san1712402937116/rw/televiseur-24-pouces-led-tv-full-hd-60-cm-avec.jpg",
         descripcion: "Televisor pequeño y versátil ideal para espacios reducidos.",
         caracteristicas: ["Tamaño compacto", "Sintonizador digital integrado", "Reproductor multimedia USB"]
