@@ -331,7 +331,7 @@ const productos = [
         ram: "8 GB", almacenamiento: "64 GB",pantalla: " IPS LCD de ~6.52–6.6 HD+ (576 x 1280 px, 60 Hz, 400–450 nits) con protección Gorilla Glass 5", Bateria: "10600 mAh"
     },
     {
-        id: 171, nombre: "Oukitel WP23 PRO",Categoria: "celulares", precio: 0,
+        id: 171, nombre: "Oukitel WP23 PRO",Categoria: "celulares", precio: 16500,
         imagen: "https://www.tradeinn.com/f/14097/140971289/oukitel-wp23-pro-8gb-128gb-6.5.webp",
         descripcion: "un teléfono todoterreno (rugged) 4G enfocado en autonomía y resistencia",
         caracteristicas: ["un teléfono todoterreno (rugged) 4G enfocado en autonomía y resistencia"],
