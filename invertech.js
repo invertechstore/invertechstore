@@ -310,19 +310,42 @@ const productos = [
         ram: "12 GB", almacenamiento: "256 GB", pantalla: "Principal AMOLED de 6,7", bateria: "5.000 mAh con carga rapida"
     },
     {
-        id: 166, nombre: "Oukitel C18 Pro Max", categoria: "celulares", precio: 0, // Coloca aquí el precio en RD$
+        id: 166, nombre: "Oukitel C18 Pro Max", categoria: "celulares", precio: 9500, 
         imagen: "https://cdn.shopify.com/s/files/1/0392/7428/3139/files/oukitel-c18-pro-max-product-color.jpg?v=1792747594",
         descripcion: "Smartphone con pantalla de 6.9 pulgadas y tasa de refresco de 120 Hz, procesador Unisoc T615 y Android 16.",
         caracteristicas: ["Cámara principal de hasta 64 MP según versión", "Conectividad 4G y NFC según versión", "Resistencia IP68, IP69K y MIL-STD-810H"],
         ram: "4 GB o 6 GB", almacenamiento: "128 GB o 256 GB", pantalla: "TFT de 6.9 pulgadas HD+ 120Hz", bateria: "5000 mAh"
     },
+    {
+        id: 169, nombre: "Redmi 17", categoria: "celulares",precio:15500,
+        imagen: "https://i.ebayimg.com/images/g/NvsAAOSwN-lnY9yN/s-l2400.jpg",
+        descripcion:" teléfono económico de gama de entrada con pantalla de 6.8 HD+, 64 GB de almacenamiento, cámara principal de 48 MP y batería de 4,750 mAh",
+        caracteristicas: ["teléfono económico de gama de entrada con pantalla de 6.8 HD+, 64 GB de almacenamiento, cámara principal de 48 MP y batería de 4,750 mAh"],
+        ram: "4 GB", Almacenamiento: "64 GB",Pantalla: " LCD/TFT de 6.8–6.82 HD+ (720 x 1640 px, 60 Hz).",bateria: "4,750 mAh"
+    },
+    {
+        id: 170, nombre: "Oukitel WP23 plus", categoria: "celulares",precio:14700,
+        imagen: "https://oukitel.es/wp-content/uploads/2025/05/oukitel-wp23pro-1-1.jpg",
+        descripcion: " un smartphone rugerizado 4G enfocado en resistencia y autonomía",
+        caracteristicas: ["un smartphone rugerizado 4G enfocado en resistencia y autonomía"],
+        ram: "8 GB", almacenamiento: "64 GB",pantalla: " IPS LCD de ~6.52–6.6 HD+ (576 x 1280 px, 60 Hz, 400–450 nits) con protección Gorilla Glass 5", Bateria: "10600 mAh"
+    },
+    {
+        id: 171, nombre: "Oukitel WP23 PRO",Categoria: "celulares", precio: 0,
+        imagen: "https://www.tradeinn.com/f/14097/140971289/oukitel-wp23-pro-8gb-128gb-6.5.webp",
+        descripcion: "un teléfono todoterreno (rugged) 4G enfocado en autonomía y resistencia",
+        caracteristicas: ["un teléfono todoterreno (rugged) 4G enfocado en autonomía y resistencia"],
+        ram: "8 GB", almacenamiento: "128 GB", pantalla: "IPS/TFT de 6.52, resolución HD+", bateria: "10,600 mAh"
+    },
+                        
+            
     // --- LAPTOPS ---
     {
         id: 4, nombre: "Laptop DELL i7", categoria: "laptops", precio: 12000,
         imagen: "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/dell/dell-15-intel-3530/media-gallery/laptop-dell-dc15250nt-sl-plastic-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1254&qlt=100,0&resMode=sharp2&size=1254,804",
         descripcion: "Laptop para estudiar, trabajar y usar aplicaciones.",
         caracteristicas: ["Pantalla integrada", "Teclado", "Configuración por confirmar"],
-        ram: "16 GB", almacenamiento: "512 GB SSD", pantalla: "Full HD IPS de 15.6 pulgadas", bateria: "41 Whr"
+        ram: "16 GB", almacenamiento: "512 GB SSDun smartphone rugerizado 4G enfocado en resistencia y autonomía", pantalla: "Full HD IPS de 15.6 pulgadas", bateria: "41 Whr"
     },
     {
         id: 5, nombre: "ELITEBOOK", categoria: "laptops", precio: 10500,
