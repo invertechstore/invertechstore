@@ -367,7 +367,7 @@ const productos = [
     },
     // --- ACCESORIOS ---
     {
-        id: 39, nombre: "Smartwatch Deportivo Pro", categoria: "Relojes", precio: 2500,
+        id: 39, nombre: "Smartwatch Deportivo Pro", categoria: "relojes", precio: 2500,
         imagen: "https://images-na.ssl-images-amazon.com/images/I/61hDZx1bOoL._AC_UL900_SR900,600_.jpg",
         descripcion: "Reloj inteligente con monitor de ritmo cardíaco y GPS integrado.",
         caracteristicas: ["Resistencia al agua 5ATM", "Modos multideporte", "Notificaciones"]
