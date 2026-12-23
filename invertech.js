@@ -1028,7 +1028,14 @@ const productos = [
         imagen: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT57N0mfAWJ5jmSNrZNt9BjNZHMPEdyvniI4cSldr_l1trut2O3pBUME6ye&s=10",
         descripcion: "Tecnología Inverter para calentar de forma uniforme sin sobrecocinar los bordes.",
         caracteristicas: ["Tecnología Inverter de calentamiento uniforme", "Diseño de acero inoxidable", "Sensor de cocción inteligente"]
-    }
+    },
+    //--RELOJES---
+    {
+        id: 168, nombre: "Kikx x9 ultra", categoria: "microondas,", precio: 1700,
+        imagen:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ90hBCHHonfTsOFv4315ZXwS5IEjTo-ujEbTTOH9GA3mQS9-JGmegOEAui&s=10",
+        descripcion: "smartwatch económico de estilo «Ultra» (caja grande de unos 49 mm) enfocado en llamadas por Bluetooth, notificaciones y combos de correas",
+        caracteristicas: ["Caja grande tipo 49 mm con tres botones/corona lateral y altavoz","Llamadas por Bluetooth y alertas de apps","Conteo de pasos, calorías y estimaciones de ritmo cardíaco/sueño"
+                          }
 ];
 
 let carrito = [];
