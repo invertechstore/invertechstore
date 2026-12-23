@@ -1031,7 +1031,7 @@ const productos = [
     },
     //--RELOJES---
     {
-        id: 168, nombre: "Kikx x9 ultra", categoria: "relojes,", precio: 1700,
+        id: 168, nombre: "Kikx x9 ultra", categoria: "relojes", precio: 1700,
         imagen:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ90hBCHHonfTsOFv4315ZXwS5IEjTo-ujEbTTOH9GA3mQS9-JGmegOEAui&s=10",
         descripcion: "smartwatch económico de estilo «Ultra» (caja grande de unos 49 mm) enfocado en llamadas por Bluetooth, notificaciones y combos de correas",
         caracteristicas: ["Caja grande tipo 49 mm con tres botones/corona lateral y altavoz","Llamadas por Bluetooth y alertas de apps","Conteo de pasos, calorías y estimaciones de ritmo cardíaco/sueño"]
